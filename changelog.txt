@@ -1,3 +1,8 @@
+= 4.4.1 =
+*Release Date - December 2, 2026*
+
+* security: prevent yet another XSS attack vector
+
 = 4.4.0 =
 *Release Date - November 10, 2026*
 
